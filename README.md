@@ -17,9 +17,6 @@
 
 Monitor gráfico de **temperatura da CPU**, **uso de memória RAM** e **relatório de problemas** para Linux. Criado para a equipe da nossa distro, funciona em qualquer sistema com Python 3 e Tkinter, sem instalar bibliotecas extras.
 
-<p align="center">
-  <img src="docs/captura.png" alt="Captura de tela do Monitor da Distro" width="720">
-</p>
 
 ## Recursos
 
